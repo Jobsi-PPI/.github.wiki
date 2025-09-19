@@ -1,4 +1,4 @@
-#📖 Jobsi – Plataforma de Micro-trabajos
+# 📖 Jobsi – Plataforma de Micro-trabajos
 
 Bienvenido a la wiki de Jobsi, un proyecto académico que busca potenciar el uso del tiempo libre de los estudiantes del Politécnico Colombiano Jaime Isaza Cadavid (PCJIC), conectándolos con oportunidades de micro-trabajos dentro del campus. 🚀
 
