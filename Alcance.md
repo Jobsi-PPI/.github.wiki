@@ -15,7 +15,7 @@ Calificaciones bilaterales para asegurar reputación.
 Panel de administrador para validar publicaciones y gestionar usuarios.
 
 
-## Futuras fases:
+## Futuras fases
 
 Chat interno en tiempo real.
 
