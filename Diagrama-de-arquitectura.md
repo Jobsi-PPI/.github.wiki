@@ -1,1 +1,1 @@
-<img width="2629" height="1340" alt="AWS Jobsi Arquitecture Diagram" src="https://github.com/user-attachments/assets/140cef5a-939b-4811-89ca-6e009ec83189" />
+<img width="1340" height="2629" alt="AWS Jobsi Arquitecture Diagram" src="https://github.com/user-attachments/assets/896dcb17-a6e3-4d49-a863-36574436082d" />
